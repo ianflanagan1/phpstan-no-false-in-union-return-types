@@ -1,0 +1,9 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoFalseInUnionTypes\NoFalseInFunctionReturnTypesRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: IanFlanagan\PhpstanRules\NoFalseInUnionTypes\NoFalseInMethodReturnTypesRule
+        tags:
+            - phpstan.rules.rule
