@@ -1,25 +1,25 @@
-# phpstan-no-false-in-union-types
+# phpstan-no-false-in-union-return-types
 
 PHPStan rules that report a function that returns `false` beside another type, such as `Order|false`. The `false` stands for a failure without saying which, and code that doesn't check for it uses it as a result: `false` is 0 in a sum and an empty string in a text.
 
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/phpstan-no-false-in-union-types
+composer require --dev ianflanagan1/phpstan-no-false-in-union-return-types
 ```
 
 With [phpstan/extension-installer](https://github.com/phpstan/extension-installer) the package is enabled automatically. Otherwise, include it in your `phpstan.neon`:
 
 ```neon
 includes:
-    - vendor/ianflanagan1/phpstan-no-false-in-union-types/rules.neon
+    - vendor/ianflanagan1/phpstan-no-false-in-union-return-types/rules.neon
 ```
 
 Requires PHP 8.3+ and PHPStan 2.4+.
 
 ## What it reports
 
-A function or method, an interface's and an abstract one among them, whose return type is a union with `false`, by its native type or its PHPDoc, nullable or not. The identifier is `noFalseInUnionTypes.return`.
+A function or method, an interface's and an abstract one among them, whose return type is a union with `false`, by its native type or its PHPDoc, nullable or not. The identifier is `noFalseInUnionReturnTypes.return`.
 
 ```php
 interface Orders

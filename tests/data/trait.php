@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoFalseInUnionTypes\Tests\data;
+namespace IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes\Tests\data;
 
 trait Finds
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoFalseInUnionTypes\Tests;
+namespace IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes\Tests;
 
-use IanFlanagan\PhpstanRules\NoFalseInUnionTypes\NoFalseInMethodReturnTypesRule;
+use IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes\NoFalseInMethodReturnTypesRule;
 use Override;
 use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;

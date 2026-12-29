@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/phpstan-no-false-in-union-types",
+    "name": "ianflanagan1/phpstan-no-false-in-union-return-types",
     "description": "PHPStan rule reporting a return type that is a union with false, which stands for a failure without saying so",
     "type": "phpstan-extension",
     "license": "MIT",
@@ -27,12 +27,12 @@
     },
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoFalseInUnionTypes\\": "src/"
+            "IanFlanagan\\PhpstanRules\\NoFalseInUnionReturnTypes\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoFalseInUnionTypes\\Tests\\": "tests/"
+            "IanFlanagan\\PhpstanRules\\NoFalseInUnionReturnTypes\\Tests\\": "tests/"
         },
         "classmap": [
             "tests/data/"

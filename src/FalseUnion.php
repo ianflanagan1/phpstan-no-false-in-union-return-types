@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoFalseInUnionTypes;
+namespace IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes;
 
 use PhpParser\Node\Identifier;
 use PHPStan\Reflection\ExtendedParametersAcceptor;
@@ -37,7 +37,7 @@ final readonly class FalseUnion
             '`%s()` returns `false` beside another type, so its `false` stands for a failure without saying which, and passes for a result where nothing checks it.',
             $name->toString(),
         ))
-            ->identifier('noFalseInUnionTypes.return')
+            ->identifier('noFalseInUnionReturnTypes.return')
             ->line($name->getStartLine())
             ->tip('Return `null` in its place where it means that the one thing asked for doesn\'t exist, and a value that names the failure where it means anything else.')
             ->build();

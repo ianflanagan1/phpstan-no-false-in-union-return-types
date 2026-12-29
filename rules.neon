@@ -1,9 +1,9 @@
 services:
     -
-        class: IanFlanagan\PhpstanRules\NoFalseInUnionTypes\NoFalseInFunctionReturnTypesRule
+        class: IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes\NoFalseInFunctionReturnTypesRule
         tags:
             - phpstan.rules.rule
     -
-        class: IanFlanagan\PhpstanRules\NoFalseInUnionTypes\NoFalseInMethodReturnTypesRule
+        class: IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes\NoFalseInMethodReturnTypesRule
         tags:
             - phpstan.rules.rule

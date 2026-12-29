@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoFalseInUnionTypes;
+namespace IanFlanagan\PhpstanRules\NoFalseInUnionReturnTypes;
 
 use PHPStan\Reflection\ClassReflection;
 
